@@ -1,0 +1,6 @@
+* [[パッケージ版|release]]
+* [[遊び方|how_to_play]]
+* [[キャラクターの追加・編集|custom_character]]
+* [[プレイ楽曲の追加・編集|custom_music]]
+* [[UIのカスタマイズ|custom_ui]]
+* [[効果音・BGMのカスタマイズ|custom_se]]
