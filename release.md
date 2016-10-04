@@ -2,6 +2,7 @@
 ZIP展開したファイルに含まれるREADME.htmlに目を通した上でご利用ください。  
 ただし、以下のファイルをダウンロードし、利用することによって生じるあらゆる問題や損害に対して、制作者は一切の責任を負いませんので予めご了承ください。
 
+* [reino_otoge_v002](https://www.dropbox.com/s/n2chvvmoy5gn54c/reino_otoge_v002.zip?dl=0)
 * ~~reino_otoge_v001~~ (公開停止)
 
 # 素材提供者様
